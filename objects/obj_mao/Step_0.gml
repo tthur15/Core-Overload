@@ -18,5 +18,6 @@ if(mouse_check_button(mb_left) && canShoot){
 		_tiro_right.image_angle = _dir + 15;
 	}
 	canShoot = false
-	alarm[0] = max(1, game_get_speed(gamespeed_fps) / (3*global.atkSpd))
+	var atk_speed_atual = global.sobrecarga ? global.atkSpd * 1.5 : global.atkSpd;
+	alarm[0] = max(1, game_get_speed(gamespeed_fps) / (3*atk_speed_atual))
 }

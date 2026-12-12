@@ -4,6 +4,19 @@
 	 var _up = keyboard_check(ord("W"));
 	 var _down = keyboard_check(ord("S"));
  #endregion
+  
+  #region SOBRECARGA
+ if(global.energia ==0){
+	 global.sobrecarga = true;
+	 image_blend = choose(c_yellow, c_red, c_white);
+ }
+ else{
+	 global.sobrecarga = false;
+	 image_blend = c_white
+ }
+ 
+ var vel_sobrecarga = global.sobrecarga ? spd * 1.4 : spd
+ #endregion
  
  #region Movimentação
 	 var _horizontal = _right - _left;
@@ -13,8 +26,8 @@
 	
 	 if(_horizontal != 0 or _vertical !=0){
 		 var _dir = point_direction(0, 0, _horizontal, _vertical);
-		 _velX = lengthdir_x(spd, _dir);
-		 _velY = lengthdir_y(spd, _dir);
+		 _velX = lengthdir_x(vel_sobrecarga, _dir);
+		 _velY = lengthdir_y(vel_sobrecarga, _dir);
 	 }
  
 	 move_and_collide(_velX, _velY, obj_wall);
@@ -33,4 +46,13 @@
  
  if(invencivel >0) invencivel -=1;
  
- if(hp<=0) room_restart();
+ if(global.energia < 0){
+	global.energia = 5;
+    global.sobrecarga = false;
+    global.tiro_triplo = false;
+    global.tiro_perfurante = 1;
+    global.ricochete = 0;
+    
+    room_goto(rm_menu);
+    exit; 
+ }

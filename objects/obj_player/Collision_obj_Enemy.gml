@@ -1,4 +1,4 @@
 if(invencivel <= 0){
-	hp -= 1;
+	global.energia -= 1;
 	invencivel = 60;
 }

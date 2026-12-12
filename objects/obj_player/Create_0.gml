@@ -1,4 +1,4 @@
-hp = 5;
+global.energia = 5;
 invencivel = 0;
 spd = 2;
 
