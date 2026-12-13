@@ -47,7 +47,8 @@
  if(invencivel >0) invencivel -=1;
  
  if(global.energia < 0){
-	global.energia = 5;
+	global.energia_max = 5;
+	global.energia = global.energia_max;
     global.sobrecarga = false;
     global.tiro_triplo = false;
     global.tiro_perfurante = 1;

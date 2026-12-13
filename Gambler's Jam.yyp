@@ -33,6 +33,7 @@
   "name":"Gambler's Jam",
   "resources":[
     {"id":{"name":"obj_botao_play","path":"objects/obj_botao_play/obj_botao_play.yy",},},
+    {"id":{"name":"obj_botao_pronto","path":"objects/obj_botao_pronto/obj_botao_pronto.yy",},},
     {"id":{"name":"obj_crank","path":"objects/obj_crank/obj_crank.yy",},},
     {"id":{"name":"obj_Enemy","path":"objects/obj_Enemy/obj_Enemy.yy",},},
     {"id":{"name":"obj_EnemyBullet","path":"objects/obj_EnemyBullet/obj_EnemyBullet.yy",},},
@@ -57,6 +58,7 @@
     {"id":{"name":"spr_bg_tileset","path":"sprites/spr_bg_tileset/spr_bg_tileset.yy",},},
     {"id":{"name":"spr_Bg","path":"sprites/spr_Bg/spr_Bg.yy",},},
     {"id":{"name":"spr_botao_play","path":"sprites/spr_botao_play/spr_botao_play.yy",},},
+    {"id":{"name":"spr_botao_pronto","path":"sprites/spr_botao_pronto/spr_botao_pronto.yy",},},
     {"id":{"name":"spr_crank_ball","path":"sprites/spr_crank_ball/spr_crank_ball.yy",},},
     {"id":{"name":"spr_crank_lever","path":"sprites/spr_crank_lever/spr_crank_lever.yy",},},
     {"id":{"name":"spr_crank","path":"sprites/spr_crank/spr_crank.yy",},},
@@ -78,10 +80,10 @@
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
+    {"roomId":{"name":"rm_menu","path":"rooms/rm_menu/rm_menu.yy",},},
     {"roomId":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
     {"roomId":{"name":"Testes","path":"rooms/Testes/Testes.yy",},},
     {"roomId":{"name":"DebugRoom","path":"rooms/DebugRoom/DebugRoom.yy",},},
-    {"roomId":{"name":"rm_menu","path":"rooms/rm_menu/rm_menu.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[
