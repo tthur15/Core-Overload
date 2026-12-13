@@ -28,20 +28,29 @@
 		 var _dir = point_direction(0, 0, _horizontal, _vertical);
 		 _velX = lengthdir_x(vel_sobrecarga, _dir);
 		 _velY = lengthdir_y(vel_sobrecarga, _dir);
+		 if(_vertical > 0){
+			 sprite_index = spr_player_walking
+		 }
+		 else if(_vertical < 0){
+			 sprite_index = spr_player_walking_back
+		 }
+		 else if (_horizontal !=0){
+			 sprite_index = spr_player_walking_side
+			 image_xscale = sign(_horizontal);
+		 }
+	 } else {
+		 if (sprite_index == spr_player_walking) {
+			 sprite_index = spr_player_idle
+		 } else if (sprite_index == spr_player_walking_back) {
+			 sprite_index = spr_player_idle_back
+		 } else if (sprite_index == spr_player_walking_side) {
+			 sprite_index = spr_player_idle_side
+		 }
 	 }
  
 	 move_and_collide(_velX, _velY, obj_wall);
 	 
-	 if(_vertical > 0){
-		 image_index = 0;
-	 }
-	 else if(_vertical < 0){
-		 image_index = 2;
-	 }
-	 else if (_horizontal !=0){
-		 image_index = 1 ;
-		 image_xscale = sign(_horizontal);
-	 }
+	 
  #endregion
  
  if(invencivel >0) invencivel -=1;
