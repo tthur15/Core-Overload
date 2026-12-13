@@ -1,3 +1,8 @@
+if (aviso_recarga > 0) {
+    aviso_recarga -= 1;
+    aviso_y += 0.25;
+}
+
 if(!instance_exists(obj_Enemy)){
 	wave_timer -= 1;
 
