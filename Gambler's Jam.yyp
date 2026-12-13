@@ -37,6 +37,7 @@
   "name":"Gambler's Jam",
   "resources":[
     {"id":{"name":"Font1","path":"fonts/Font1/Font1.yy",},},
+    {"id":{"name":"FontEnergy","path":"fonts/FontEnergy/FontEnergy.yy",},},
     {"id":{"name":"Credits","path":"notes/Credits/Credits.yy",},},
     {"id":{"name":"obj_botao_play","path":"objects/obj_botao_play/obj_botao_play.yy",},},
     {"id":{"name":"obj_botao_pronto","path":"objects/obj_botao_pronto/obj_botao_pronto.yy",},},
