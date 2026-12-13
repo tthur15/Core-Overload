@@ -1,8 +1,8 @@
   #region CONTROLES
-	 var _right = keyboard_check(ord("D"));
-	 var _left = keyboard_check(ord("A"));
-	 var _up = keyboard_check(ord("W"));
-	 var _down = keyboard_check(ord("S"));
+	 var _right = keyboard_check(ord("D")) || keyboard_check(vk_right);
+	 var _left = keyboard_check(ord("A")) || keyboard_check(vk_left);
+	 var _up = keyboard_check(ord("W")) || keyboard_check(vk_up);
+	 var _down = keyboard_check(ord("S")) || keyboard_check(vk_down);
  #endregion
   
   #region SOBRECARGA
