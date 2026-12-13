@@ -5,8 +5,13 @@
 	 var _down = keyboard_check(ord("S")) || keyboard_check(vk_down);
  #endregion
   
+  global.energia = min(global.energia, global.energia_max);
+  
   #region SOBRECARGA
  if(global.energia ==0){
+	 if (!global.sobrecarga) {
+        audio_play_sound(snd_sobrecarga, 3, false); // Toca só no exato instante que entra em Sobrecarga!
+     }
 	 global.sobrecarga = true;
 	 image_blend = choose(c_yellow, c_red, c_white);
  }
@@ -21,8 +26,17 @@
  #region Movimentação
 	 var _horizontal = _right - _left;
 	 var _vertical = _down - _up;
-	var _velX = 0;
-	var _velY = 0;
+	 
+	  if(_horizontal != 0 or _vertical !=0){
+		 if (!audio_is_playing(snd_footsteps)) {
+			 var _som = audio_play_sound(snd_footsteps, 1, false);
+			 audio_sound_pitch(_som, random_range(0.9, 1.1));
+			 audio_sound_gain(_som, 0.25, 0);
+		 }
+	  }
+	 
+	 var _velX = 0;
+	 var _velY = 0;
 	
 	 if(_horizontal != 0 or _vertical !=0){
 		 var _dir = point_direction(0, 0, _horizontal, _vertical);

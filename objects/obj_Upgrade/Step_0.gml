@@ -8,6 +8,7 @@
 	 
 	 if(!_item.comprado and global.energia >= _item.custo){
 		 global.energia -= _item.custo;
+		  audio_play_sound(snd_compra, 2, false);
 		 if(!_item.repetivel){
 			_item.comprado = true;
 		 }
@@ -27,8 +28,6 @@
 				break
 			case "energia_up":
 				global.energia_max += 1;
-                global.energia += 1;
-				room_goto(Room1);
                 break;
 		 }
 	 }

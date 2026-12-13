@@ -8,4 +8,6 @@ global.tiro_triplo = false;
 global.tiro_perfurante = 0;
 global.ricochete = 0;
 
+audio_play_sound(snd_botao, 2, false);
+
 room_goto(Room1);
