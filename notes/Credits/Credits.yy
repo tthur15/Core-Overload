@@ -1,0 +1,11 @@
+{
+  "$GMNotes":"v2",
+  "%Name":"Credits",
+  "name":"Credits",
+  "parent":{
+    "name":"Fonts",
+    "path":"folders/Fonts.yy",
+  },
+  "resourceType":"GMNotes",
+  "resourceVersion":"2.0",
+}

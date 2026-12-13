@@ -5,10 +5,11 @@ if(!instance_exists(obj_Enemy)){
 		global.wave_atual+=1;
 		wave_timer = 120;
 		
-		if ((global.wave_atual - 1) mod 4 == 0) {
-            room_goto(Testes); 
+		//if ((global.wave_atual - 1) mod 4 == 0) {
+			obj_room_changer.changeRoom(Testes)
+            //room_goto(Testes); 
             exit;
-        }
+        //}
 		
 		if(global.wave_atual <= array_length(global.waves)){
 			spawnWave(global.wave_atual);
