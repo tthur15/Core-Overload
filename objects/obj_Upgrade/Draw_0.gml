@@ -53,9 +53,9 @@ for (var i = 0; i < UPGRADE_AMOUNT; i++) {
 gpu_set_alphatestenable(false)
 gpu_set_blendmode(bm_normal)
 
-draw_set_color(c_lime);
-
-draw_set_halign(fa_left)
-draw_text(10, 10, "Energy: " + string(global.energia));
-draw_text(10, 30, "Selected: " + string(indice_selecionado) + " (" + upgrades[indice_selecionado].nome + ")");
+draw_set_font(Font1);
+draw_set_halign(fa_left);
+draw_set_valign(fa_top);
 draw_set_color(c_white);
+
+draw_text(16, 300, "ENERGY: " + string(global.energia) + "/" + string(global.energia_max));
