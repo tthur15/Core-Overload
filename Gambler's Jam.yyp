@@ -38,6 +38,7 @@
     {"id":{"name":"obj_crank","path":"objects/obj_crank/obj_crank.yy",},},
     {"id":{"name":"obj_Enemy","path":"objects/obj_Enemy/obj_Enemy.yy",},},
     {"id":{"name":"obj_EnemyBullet","path":"objects/obj_EnemyBullet/obj_EnemyBullet.yy",},},
+    {"id":{"name":"obj_Horse","path":"objects/obj_Horse/obj_Horse.yy",},},
     {"id":{"name":"obj_mao","path":"objects/obj_mao/obj_mao.yy",},},
     {"id":{"name":"obj_MeleeEnemy","path":"objects/obj_MeleeEnemy/obj_MeleeEnemy.yy",},},
     {"id":{"name":"obj_player","path":"objects/obj_player/obj_player.yy",},},
@@ -65,6 +66,7 @@
     {"id":{"name":"spr_crank","path":"sprites/spr_crank/spr_crank.yy",},},
     {"id":{"name":"spr_energy","path":"sprites/spr_energy/spr_energy.yy",},},
     {"id":{"name":"spr_gui","path":"sprites/spr_gui/spr_gui.yy",},},
+    {"id":{"name":"spr_horse","path":"sprites/spr_horse/spr_horse.yy",},},
     {"id":{"name":"spr_mao","path":"sprites/spr_mao/spr_mao.yy",},},
     {"id":{"name":"spr_mask","path":"sprites/spr_mask/spr_mask.yy",},},
     {"id":{"name":"spr_melee_enemy","path":"sprites/spr_melee_enemy/spr_melee_enemy.yy",},},
@@ -89,8 +91,8 @@
   "RoomOrderNodes":[
     {"roomId":{"name":"rm_menu","path":"rooms/rm_menu/rm_menu.yy",},},
     {"roomId":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
-    {"roomId":{"name":"Testes","path":"rooms/Testes/Testes.yy",},},
     {"roomId":{"name":"DebugRoom","path":"rooms/DebugRoom/DebugRoom.yy",},},
+    {"roomId":{"name":"Testes","path":"rooms/Testes/Testes.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[

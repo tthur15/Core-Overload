@@ -54,5 +54,18 @@
             "RangedEnemy", 8,
             "RadialEnemy", 4
         ]
+    },
+    {
+        "wave": 9,
+        "enemies": [
+            "MeleeEnemy", 6,
+            "RadialEnemy", 8
+        ]
+    },
+    {
+        "wave": 10,
+        "enemies": [
+            "Horse", 1
+        ]
     }
 ]
